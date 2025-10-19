@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="utf-8">
+    <title>About</title>
+    {% include "bootstrap.html" %}
+    <link rel="stylesheet" href="{% static 'chess.css' %}" />
+</head>
+<body>
+    {% include "navigation.html" %}
+    <div class="container">
+        <h1 class="text-center">CSCI 565: Midterm Project by Aaron Joseph</h1>
+        <h2>About</h2>
+        <div class="jumbotron">
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="{% static 'IMG_0724.JPG' %}" class="img-fluid" alt="Profile Photo"/>
+                </div>
+                <div class="col-md-8">
+                    <h3>Aaron Joseph</h3>
+                    <p>
+                        This is my midterm project for CSCI 565: Server-Side Development. 
+                        I have implemented a single-player chess game using Django with server-side 
+                        rendering. The application includes user authentication, persistent game state, 
+                        and a responsive Bootstrap interface.
+                    </p>
+                    <p>
+                        Features implemented:
+                    </p>
+                    <ul>
+                        <li>User registration and authentication</li>
+                        <li>Per-user game state persistence</li>
+                        <li>Server-side chess board rendering</li>
+                        <li>Form-based piece movement with validation</li>
+                        <li>Multiple informational pages (History, Rules, About)</li>
+                        <li>Responsive Bootstrap design</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

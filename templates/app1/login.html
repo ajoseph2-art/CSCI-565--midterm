@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% include "bootstrap.html" %}
+    {% load static %}
+    {% load bootstrap4 %}
+    <meta charset="utf-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="{% static 'chess.css' %}" />
+</head>
+<body>
+    {% include "navigation.html" %}
+    <div class="container">
+        <h1 class="text-center">CSCI 565: Midterm Project by Aaron Joseph</h1>
+        <div class="jumbotron">
+            <h2>Login</h2>
+            <form action="/login/" method="POST">
+                {% csrf_token %}
+                {% bootstrap_form login_form %}
+                <input type="submit" class="btn btn-primary" value="Login" />
+                <br/><br/>
+                Click <a href="/join">here</a> to join.
+            </form>
+        </div>
+    </div>
+</body>
+</html>

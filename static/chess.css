@@ -1,0 +1,15 @@
+/* Minimal styles (same as v1) */
+html, body { padding: 0; margin: 0; }
+body { padding: 24px; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial; }
+
+h1 { text-align: center; margin-bottom: 12px; }
+#chessboard { margin: 12px auto; max-width: 560px; }
+#chessboard table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+#chessboard th { background: tan; border: 1px solid #000; width: 44px; height: 28px; font: 600 13px/1 system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial; text-transform: lowercase; text-align: center; }
+#chessboard td { background: tan; width: 60px; height: 60px; border: 1px solid #000; font-size: 48px; text-align: center; vertical-align: middle; }
+#chessboard tr:nth-child(odd) > td:nth-of-type(even) { background: chocolate; }
+#chessboard tr:nth-child(even) > td:nth-of-type(odd) { background: chocolate; }
+.controls { display: flex; gap: 8px; justify-content: center; margin-top: 12px; }
+.controls input { padding: 6px 8px; font-size: 14px; }
+.controls button { padding: 6px 10px; font-size: 14px; }
+@media (max-width: 480px) { #chessboard td { font-size: 36px; height: 48px; } }
